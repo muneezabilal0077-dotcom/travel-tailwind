@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Traverse Landing Page</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body
+    class="font-sans bg-fixed bg-center bg-cover scroll-smooth"
+    style="background-image: url('./images/main img (1).jpg');"
+>
+
+    <!-- ================= SECTION 1 : WELCOME ================= -->
+    <section class="h-screen flex flex-col items-center justify-center relative">
+
+        <!-- Logo -->
+        <div class="flex items-center space-x-3 absolute top-5 ">
+            <img src="./images/logomark.svg" class="w-12 h-12">
+            <span class="text-white text-2xl font-bold">Traverse</span>
+        </div>
+
+        <!-- Main Heading -->
+        <h1 class="text-white text-5xl font-bold text-center">
+            Unique Trip for <br>
+            Adventurous <br>
+            Travelers
+        </h1>
+
+        <!-- Button -->
+        <a href="#dreams"
+           class="border-2 text-white font-semibold py-3 px-6 rounded-full mt-12 hover:opacity-80"
+           style="background-color: lch(71.15% 34 196.84 / 0.226);">
+            Book A Trip
+        </a>
+
+    </section>
+
+    <!-- ================= SECTION 2 : DREAMS ================= -->
+    <section id="dreams"
+             class="h-screen flex flex-col items-center justify-center text-center">
+
+        <h2 class="text-xl font-semibold mb-6"
+            style="color: lch(80.85% 40.25 196.69);">
+            WHAT DREAMS ARE MADE OF
+        </h2>
+
+        <h1 class="text-white text-5xl font-bold mb-6">
+            Trip for Explorers
+        </h1>
+
+        <p class="text-white text-lg max-w-2xl">
+            Find once-in-a-lifetime locations and reserve them for travelers
+            full of adventure. Calling all explorers to exotic destinations.
+        </p>
+
+    </section>
+
+    <!-- ================= SECTION 3 : OFF THE BEATEN PATH ================= -->
+    <section class="h-screen flex flex-col justify-start pt-16 pl-12">
+
+        <h2 class="text-lg font-semibold mb-4"
+            style="color: lch(76.13% 38.85 196.65);">
+            OFF THE BEATEN PATH
+        </h2>
+
+        <h1 class="text-white text-5xl font-bold mb-4">
+            Places without people
+        </h1>
+
+        <p class="text-white text-lg max-w-2xl mb-6">
+            We specialize in finding places no one else knows about.
+        </p>
+
+        <!-- Image Slider -->
+        <div class="flex space-x-4 overflow-x-auto pr-6">
+            <img src="./images/slider-1.jpg" class="w-40 h-80 object-cover rounded-lg">
+            <img src="./images/slider-2.jpg" class="w-40 h-80 object-cover rounded-lg">
+            <img src="./images/slider-3.jpg" class="w-40 h-80 object-cover rounded-lg">
+            <img src="./images/slider-4.jpg" class="w-40 h-80 object-cover rounded-lg">
+            <img src="./images/slider-7.jpg" class="w-40 h-80 object-cover rounded-lg">
+        </div>
+
+    </section>
+
+    <!-- ================= SECOND LAST PAGE (WORLD MAP BACKGROUND) ================= -->
+    <section
+        class="min-h-screen flex flex-col justify-between px-5 py-20 bg-cover bg-center bg-fixed"
+        style="background-image: url('./images/last picture.png');"
+    >
+        <!-- ===== TOP RIGHT TEXT ===== -->
+        <div class="flex justify-end">
+            <div class="max-w-lg text-right">
+
+                <h2 class="text-sm font-semibold mb-2"
+                    style="color: lch(76.13% 38.85 196.65);">
+                    A GLOBE OF POSSIBILITIES
+                </h2>
+
+                <h1 class="text-white text-5xl font-bold leading-tight">
+                    Happy Travelers <br>
+                    the World Over
+                </h1>
+
+                <p class="text-white text-lg mt-4">
+                    Don't take our word for it! Thousands of adventurous travelers
+                    have enjoyed more than 250 exotic locations all over the globe!
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= LAST PAGE (BLACK BACKGROUND + SIGN-UP) ================= -->
+    <section class="min-h-screen flex flex-col justify-between items-center px-12 py-20 bg-black">
+
+        <!-- ===== IMAGE AT TOP (CENTERED) ===== -->
+        <div class="mb-12">
+                 alt="Last Page Illustration"
+                 class="max-w-xl w-full object-contain">
+        </div>
+
+        <!-- ===== SIGN UP CENTER ===== -->
+        <div class="flex flex-col items-center text-center">
+
+            <h2 class="text-sm font-semibold mb-2 text-teal-400">
+                IT'S TIME TO EXPLORE
+            </h2>
+
+            <h1 class="text-white text-4xl font-bold mb-4">
+                Get Hidden Locations
+            </h1>
+
+            <p class="text-white text-lg max-w-md mb-8">
+                Not sure where to start? Drop us a line, and we'll send you
+                new locations before they're shown on our website.
+            </p>
+
+            <!-- Email Input -->
+            <div class="flex items-center border-2 border-teal-400 rounded-full px-4 py-2">
+                <input type="email"
+                       placeholder="Email Address"
+                       class="bg-transparent outline-none text-white px-4 w-64">
+
+                <button
+                    class="ml-2 px-6 py-2 rounded-full font-semibold bg-teal-400 text-black hover:opacity-80 transition">
+                    SIGN UP
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="w-full border-t border-gray-800 mt-20 pt-10">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-1 text-gray-300 text-sm">
+
+                <div>
+                    <h3 class="text-white mb-2 font-semibold">Traverse</h3>
+                    <p>We curate unique experiences for the adventurous traveler.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-white mb-2 font-semibold">About</h3>
+                    <p>About Us</p>
+                    <p>Press</p>
+                    <p>News</p>
+                </div>
+
+                <div>
+                    <h3 class="text-white mb-2 font-semibold">Locations</h3>
+                    <p>Africa</p>
+                    <p>Asia</p>
+                    <p>Europe</p>
+                    <p>North America</p>
+                </div>
+
+                <div>
+                    <h3 class="text-white mb-2 font-semibold">Contact Us</h3>
+                    <p>Email</p>
+                    <p>Instagram</p>
+                    <p>Facebook</p>
+                    <p>Twitter</p>
+                </div>
+
+            </div>
+        </footer>
+
+    </section>
+
+</body>
+</html>
